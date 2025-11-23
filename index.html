@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pergunta</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="main">
+        <h2>Qual é o seu nome?</h2>
+        <input type="text" id="name" placeholder="Digite seu nome">
+        <button onclick="saveName()">Enviar</button>
+    </div>
+    <script>
+        function saveName() {
+            const name = document.getElementById("name").value;
+            localStorage.setItem("name", name); // Salva o nome
+            window.location.href = "text.html"; // Abre o outro HTML
+        }
+    </script>
+</body>
+</html>
